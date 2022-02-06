@@ -10,7 +10,7 @@ An incomplete list of projects that are using EditorConfig:
 
 [Angular Leaflet Directive](http://tombatossals.github.io/angular-leaflet-directive/#!/) ([source](https://github.com/tombatossals/angular-leaflet-directive)) -- Angular directives for leaflet library
 
-[animate.css](https://daneden.github.io/animate.css/) ([source](https://github.com/daneden/animate.css/blob/master/.editorconfig)) -- CSS animation library
+[animate.css](https://daneden.github.io/animate.css/) ([source](https://github.com/daneden/animate.css/blob/main/.editorconfig)) -- CSS animation library
 
 [async](https://github.com/caolan/async) ([source](https://github.com/caolan/async/blob/master/.editorconfig)) -- Async utilities for node and the browser
 
