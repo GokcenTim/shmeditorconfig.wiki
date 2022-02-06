@@ -75,7 +75,7 @@ An incomplete list of projects that are using EditorConfig:
 
 [FreeCodeCamp](http://www.freecodecamp.com/) ([source](https://github.com/freeCodeCamp/freeCodeCamp/blob/master/.editorconfig)) -- Learn to code and help nonprofits.
 
-[free-programming-books](https://github.com/vhf/free-programming-books) ([source](https://github.com/vhf/free-programming-books/blob/master/.editorconfig)) -- Freely available programming books
+[free-programming-books](https://github.com/EbookFoundation/free-programming-books) ([source](https://github.com/EbookFoundation/free-programming-books/blob/main/.editorconfig)) -- An awesome listing about freely available programming books and other resources
 
 [Front-End Developer Interview Questions](http://h5bp.github.io/Front-end-Developer-Interview-Questions/) ([source](https://github.com/h5bp/Front-end-Developer-Interview-Questions/blob/master/.editorconfig))
 
