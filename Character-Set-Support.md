@@ -6,7 +6,7 @@ We should decide which character sets to support for each/all plugins.  Other ch
 - [UTF-16](https://en.wikipedia.org/wiki/UTF-16), LE/BE, BOM unspecified.
 - [Latin-1](https://en.wikipedia.org/wiki/Latin-1)
 
-If an implementation wishes to define a new character set, it is recommended that it consults outside authorities such as the [WHATWG Encoding Standard](https://encoding.spec.whatwg.org/) and the [IANA Character Set registry](iana.org/assignments/character-sets/character-sets.xhtml). Using a special prefix such as `x-` is neither required nor recommended, as unsupported values are simply ignored.
+If an implementation wishes to define a new character set, it is recommended that it consults outside authorities such as the [WHATWG Encoding Standard](https://encoding.spec.whatwg.org/) and the [IANA Character Set registry](https://iana.org/assignments/character-sets/character-sets.xhtml). Using a special prefix such as `x-` is neither required nor recommended, as unsupported values are simply ignored.
 
 # Setting character sets in text editors
 
