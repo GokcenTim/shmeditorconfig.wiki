@@ -103,7 +103,7 @@ An incomplete list of projects that are using EditorConfig:
 
 [HTML5 Boilerplate](https://html5boilerplate.com/) ([source](https://github.com/h5bp/html5-boilerplate/blob/master/.editorconfig)) -- front-end web app template
 
-[htop](https://hisham.hm/htop) ([source](https://github.com/hishamhm/htop/blob/master/.editorconfig)) -- interactive process viewer
+[htop](https://htop.dev/) ([source](https://github.com/htop-dev/htop/blob/main/.editorconfig)) -- interactive process viewer
 
 [httpie](http://httpie.org/) ([source](https://github.com/jkbrzt/httpie/blob/master/.editorconfig)) -- CLI HTTP client
 
