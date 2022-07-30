@@ -1,5 +1,3 @@
-# How to create an EditorConfig plugin
-
 We want every text editor and IDE to understand `.editorconfig` files.  This document is a guide for EditorConfig plugin developers (or aspiring plugin developers).  If you want to make a plugin for your text editor, please read this document and consider the below suggestions while developing your plugin.
 
 
