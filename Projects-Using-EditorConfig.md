@@ -138,6 +138,8 @@ An incomplete list of projects that are using EditorConfig:
 
 [LibreOffice](http://www.libreoffice.org/) ([source](https://github.com/LibreOffice/core/blob/master/.editorconfig)) -- The free office suite
 
+[libssh](http://www.libssh.org/) ([source](https://gitlab.com/libssh/libssh-mirror/-/blob/master/.editorconfig)) -- The SSH library
+
 [lodash](https://lodash.com/) ([source](https://github.com/lodash/lodash/blob/master/.editorconfig)) -- JavaScript utility library
 
 [macOSetup](https://sh0shin.org/macosetup/) ([source](https://github.com/sh0shin/macosetup/blob/master/.editorconfig)) -- macOS setup & configuration automation
