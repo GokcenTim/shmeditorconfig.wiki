@@ -84,6 +84,9 @@ The screen column can be an absolute number, or a number preceded with
 
 Not possible. Can be manually done by TextFX plugin to rewrap selected text. ( **TextFX** -> **TextFX Edit** -> **ReWrap Text to (72 or clipboard) width** )
 
+Notepad++ has a setting to display (multiple) "rulers" i.e. visual indicator(s) by means of a colored line. See `Settings` > `Preferences...` > `Margins/Border/Edge` > `Vertical Edge Settings`:
+Add your column marker by indicating its position with a decimal number. You can define several column markers by using white space to separate the different numbers.
+
 ### Gedit
 
 Has a "Display right margin at column:" preference to display what width we want the text to be. It doesn't support a mode to enforce that width though. Maybe trough plugins.
