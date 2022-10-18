@@ -42,6 +42,8 @@ An incomplete list of projects that are using EditorConfig:
 
 [clipboard.js](https://clipboardjs.com/) ([source](https://github.com/zenorocha/clipboard.js/blob/master/.editorconfig)) -- Modern copy to clipboard
 
+[CockroachDB](https://www.cockroachlabs.com) ([source](https://github.com/cockroachdb/cockroach/blob/master/.editorconfig)) -- Cloud-native distributed SQL database
+
 [diaspora](https://diasporafoundation.org/) ([source](https://github.com/diaspora/diaspora/blob/develop/.editorconfig)) -- distributed social network
 
 [discourse](http://www.discourse.org/) ([source](https://github.com/discourse/discourse/blob/master/.editorconfig)) -- community discussion platform
@@ -57,7 +59,6 @@ An incomplete list of projects that are using EditorConfig:
 [Drupal](http://drupal.org) ([source](https://git.drupalcode.org/project/drupal/blob/HEAD/.editorconfig)) -- Drupal is an open source content management platform powering millions of websites and applications.
 
 [ECMA262](https://tc39.github.io/ecma262/) ([source](https://github.com/tc39/ecma262/blob/master/.editorconfig)) -- Status, process, and documents for ECMA262
-
 
 [Effeckt.css](https://h5bp.github.io/Effeckt.css/) ([source](https://github.com/h5bp/Effeckt.css/blob/master/.editorconfig)) -- transitions and animations library
 
