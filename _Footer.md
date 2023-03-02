@@ -1,1 +1,0 @@
-[Properties](https://github.com/editorconfig/editorconfig/wiki/EditorConfig-Properties) - [FAQ](https://github.com/editorconfig/editorconfig/wiki/FAQ) - [EditorConfig](https://editorconfig.org)
