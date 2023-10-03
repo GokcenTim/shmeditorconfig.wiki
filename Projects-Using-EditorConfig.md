@@ -40,6 +40,8 @@ An incomplete list of projects that are using EditorConfig:
 
 [Chocolatey](http://chocolatey.org/) ([source](https://github.com/chocolatey/choco)) -- Chocolatey - Like apt-get, but for Windows.
 
+[Clifm](https://github.com/leo-arch/clifm) ([source](https://github.com/leo-arch/clifm)) -- The command line file manager
+
 [clipboard.js](https://clipboardjs.com/) ([source](https://github.com/zenorocha/clipboard.js/blob/master/.editorconfig)) -- Modern copy to clipboard
 
 [CockroachDB](https://www.cockroachlabs.com/) ([source](https://github.com/cockroachdb/cockroach/blob/master/.editorconfig)) -- Cloud-native distributed SQL database
