@@ -208,6 +208,8 @@ jQuery ([source](https://github.com/jquery/jquery)) -- jQuery JavaScript Library
 
 [Ruby](http://www.ruby-lang.org/) ([source](https://bugs.ruby-lang.org/projects/ruby-trunk/repository)) -- Ruby Programming Language
 
+[Rust](https://www.rust-lang.org/) ([source](https://github.com/rust-lang/rust/blob/master/.editorconfig)) -- Rust Programming Language
+
 [Sails](http://sailsjs.org/) ([source](https://github.com/balderdashy/sails/blob/master/.editorconfig)) -- Node.js MVC framework
 
 [screenfull.js](https://github.com/sindresorhus/screenfull.js#readme) ([source](https://github.com/sindresorhus/screenfull.js)) -- Simple wrapper for cross-browser usage of the JavaScript Fullscreen API
@@ -235,6 +237,8 @@ jQuery ([source](https://github.com/jquery/jquery)) -- jQuery JavaScript Library
 [TodoMVC](http://todomvc.com/) ([source](https://github.com/tastejs/todomvc)) -- A common learning application for popular JavaScript MV* frameworks
 
 [Typeplate](http://typeplate.com/) ([source](https://github.com/typeplate/typeplate.github.com/blob/master/.editorconfig)) -- Typeplate "A Typographic Starter Kit"
+
+[TypeScript](https://www.typescriptlang.org/) ([source](https://github.com/microsoft/TypeScript/blob/main/.editorconfig)) -- TypeScript programming language
 
 [TYPO3 CMS](http://www.typo3.org/) ([source](https://git.typo3.org/Packages/TYPO3.CMS.git/blob/HEAD:/.editorconfig)) -- A enterprise content management framework
 
