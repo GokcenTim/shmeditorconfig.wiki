@@ -132,7 +132,7 @@ An incomplete list of projects that are using EditorConfig:
 
 [jquery-powertip](https://github.com/stevenbenner/jquery-powertip) -- A [jQuery](http://jquery.com/) plugin that creates hover tooltips.
 
-jQuery ([source](https://github.com/jquery/jquery)) -- jQuery JavaScript Library
+[jQuery](https://jquery.com/) ([source](https://github.com/jquery/jquery)) -- jQuery JavaScript Library
 
 [Kong](https://getkong.org/) ([source](https://github.com/kong/kong/blob/master/.editorconfig)) -- The Microservice API Gateway
 
