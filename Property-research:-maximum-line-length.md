@@ -107,7 +107,8 @@ TODO
 
 ### Visual Studio
 
-TODO
+[EditorConfig Guidelines](https://marketplace.visualstudio.com/items?itemName=Ivan.EditorConfigGuidelines)
+extension adds support for `guidelines` .editorconfig property.
 
 ### Visual Studio Code
 
