@@ -130,6 +130,7 @@ turn off this feature (use the editor settings).
 
 - Emacs
 - Vim
+- Neovim
 - Atom
 - ReSharper and Rider
 - AppCode, IntelliJ IDEA, PhpStorm, PyCharm, RubyMine, and WebStorm
