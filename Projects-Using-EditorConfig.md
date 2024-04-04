@@ -94,6 +94,8 @@ An incomplete list of projects that are using EditorConfig:
 
 [Google Web Starter Kit](https://developers.google.com/web/starter-kit/) ([source](https://github.com/google/web-starter-kit/blob/master/.editorconfig)) -- boilerplate for multi-device web development
 
+[Grace Version Control System](https://github.com/ScottArbeit/grace) ([source](https://github.com/ScottArbeit/Grace/blob/main/src/.editorconfig)) -- A new, cloud-native, web-scale version control system
+
 [grunt-shell](https://github.com/sindresorhus/grunt-shell#readme) ([source](https://github.com/sindresorhus/grunt-shell)) -- Grunt task to run shell commands
 
 [gulp](http://gulpjs.com/) ([source](https://github.com/gulpjs/gulp/blob/master/.editorconfig)) -- Node.js-based streaming build system
