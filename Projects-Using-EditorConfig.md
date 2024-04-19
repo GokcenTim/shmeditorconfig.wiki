@@ -138,6 +138,8 @@ jQuery ([source](https://github.com/jquery/jquery)) -- jQuery JavaScript Library
 
 [Kong](https://getkong.org/) ([source](https://github.com/kong/kong/blob/master/.editorconfig)) -- The Microservice API Gateway
 
+[ktlint](https://pinterest.github.io/ktlint/) ([source](https://github.com/pinterest/ktlint/)) -- An anti-bikeshedding Kotlin linter with built-in formatter
+
 [Laravel](https://laravel.com/) ([source](https://github.com/laravel/laravel/blob/master/.editorconfig)) -- The PHP Framework For Web Artisans
 
 [Learn Git Branching](http://pcottle.github.com/learnGitBranching/?demo) ([source](https://github.com/pcottle/learnGitBranching/blob/master/.editorconfig)) -- An interactive git visualization to challenge and educate!
